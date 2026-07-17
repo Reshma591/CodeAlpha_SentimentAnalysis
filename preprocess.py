@@ -1,17 +1,4 @@
-"""
-CodeAlpha - Task 4: Sentiment Analysis
-PROGRAM 1: preprocess.py
-=========================
-Loads the raw CSV dataset, cleans the text (lowercase, remove URLs/punctuation,
-remove stopwords, lemmatize), and saves a clean CSV ready for Program 2.
 
-USAGE:
-    Step A (find your column name):
-        python preprocess.py --data data/reviews.csv
-
-    Step B (clean it):
-        python preprocess.py --data data/reviews.csv --text_col Text
-"""
 
 import argparse
 import os
