@@ -1,17 +1,3 @@
-"""
-CodeAlpha - Task 4: Sentiment Analysis
-PROGRAM 2: sentiment_analysis.py
-==================================
-Reads the CLEANED CSV produced by Program 1 (preprocess.py), then:
-  1. Labels sentiment using VADER (lexicon-based)
-  2. Trains a TF-IDF + Logistic Regression ML classifier
-  3. Generates charts (distribution, confusion matrix, word clouds)
-  4. Saves the final labeled dataset + reports to outputs/
-
-USAGE:
-    python sentiment_analysis.py --data data/clean_data.csv
-"""
-
 import argparse
 import os
 
